@@ -1,0 +1,6 @@
+yt-dlp
+openai-whisper
+moviepy
+google-generativeai
+google-auth-oauthlib
+google-api-python-client

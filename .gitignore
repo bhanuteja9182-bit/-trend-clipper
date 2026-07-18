@@ -1,0 +1,18 @@
+# Secrets — NEVER commit these
+client_secret.json
+token.json
+.env
+
+# Generated media (large files, regenerated on each run)
+downloads/
+output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
